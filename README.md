@@ -6,8 +6,8 @@
 </a>
 
 <p align="center">
-  <a href="https://www.seavik.site/"><picture><source media="(max-width: 767px)" srcset="./assets/links/portfolio-mobile.svg"><img src="./assets/links/portfolio.svg" alt="Portfolio"></picture></a>&#8288;<a href="https://www.linkedin.com/in/mao-seavik"><picture><source media="(max-width: 767px)" srcset="./assets/links/linkedin-mobile.svg"><img src="./assets/links/linkedin.svg" alt="LinkedIn"></picture></a>
-  <a href="https://huggingface.co/Maoseavik"><picture><source media="(max-width: 767px)" srcset="./assets/links/hugging-face-mobile.svg"><img src="./assets/links/hugging-face.svg" alt="Hugging Face"></picture></a>&#8288;<a href="https://www.seavik.site/#contact"><picture><source media="(max-width: 767px)" srcset="./assets/links/contact-mobile.svg"><img src="./assets/links/contact.svg" alt="Get in touch"></picture></a>
+  <a href="https://www.seavik.site/"><picture><source media="(min-width: 358px) and (max-width: 488px), (min-width: 656px) and (max-width: 777px), (min-width: 956px) and (max-width: 1239px)" srcset="./assets/links/portfolio-mobile.svg"><img src="./assets/links/portfolio.svg" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/mao-seavik"><picture><source media="(min-width: 358px) and (max-width: 488px), (min-width: 656px) and (max-width: 777px), (min-width: 956px) and (max-width: 1239px)" srcset="./assets/links/linkedin-mobile.svg"><img src="./assets/links/linkedin.svg" alt="LinkedIn"></picture></a>
+  <a href="https://huggingface.co/Maoseavik"><picture><source media="(min-width: 358px) and (max-width: 488px), (min-width: 656px) and (max-width: 777px), (min-width: 956px) and (max-width: 1239px)" srcset="./assets/links/hugging-face-mobile.svg"><img src="./assets/links/hugging-face.svg" alt="Hugging Face"></picture></a><a href="https://www.seavik.site/#contact"><picture><source media="(min-width: 358px) and (max-width: 488px), (min-width: 656px) and (max-width: 777px), (min-width: 956px) and (max-width: 1239px)" srcset="./assets/links/contact-mobile.svg"><img src="./assets/links/contact.svg" alt="Get in touch"></picture></a>
 </p>
 
 ### សួស្តី! I’m Seavik.
