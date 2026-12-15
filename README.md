@@ -7,7 +7,7 @@
   </a>
 </p>
 
-**សួស្តី!** I’m Seavik, a software development student at Norton University. I build web apps and AI tools for shop owners and farmers in Cambodia. I also write native Mac apps in Swift.
+**សួស្តី!** I’m Seavik, a software development student at Norton University. I build Web Development and AI tools for shop owners and farmers in Cambodia. In free time i also write native Mac apps in Swift.
 
 <p>
   <a href="https://www.seavik.site/"><picture><source media="(min-width: 442px) and (max-width: 559px), (min-width: 768px) and (max-width: 849px)" srcset="./assets/profile/portfolio-wide.svg"><img src="./assets/profile/portfolio-link.svg" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/mao-seavik"><img src="./assets/profile/linkedin-link.svg" alt="LinkedIn"></a>
