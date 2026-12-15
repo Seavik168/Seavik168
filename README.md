@@ -1,17 +1,17 @@
 <p>
-<a href="https://www.seavik.site/">
-  <picture>
-    <source media="(max-width: 640px)" srcset="./assets/profile/seavik-mobile.svg">
-    <img src="./assets/profile/seavik.svg" width="100%" alt="Mao Seavik, Software Engineer in Phnom Penh, Cambodia. Clawd taps a star into the sunset.">
-  </picture>
-</a>
+  <a href="https://www.seavik.site/">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/profile/seavik-mobile.svg">
+      <img src="./assets/profile/seavik.svg" width="100%" alt="Mao Seavik, Software Engineer in Phnom Penh, Cambodia. Clawd taps a star into the sunset.">
+    </picture>
+  </a>
 </p>
 
 **សួស្តី!** I’m Seavik, a software development student at Norton University. I build web apps and AI tools for shop owners and farmers in Cambodia. I also write native Mac apps in Swift.
 
 <p>
-  <a href="https://www.seavik.site/"><img src="./assets/profile/portfolio.svg" alt="" width="16" height="16" align="middle">&nbsp;Portfolio</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#8288;<a href="https://www.linkedin.com/in/mao-seavik"><img src="./assets/profile/linkedin.svg" alt="" width="16" height="16" align="middle">&nbsp;LinkedIn</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://huggingface.co/Maoseavik"><img src="./assets/profile/hugging-face.svg" alt="" width="16" height="16" align="middle">&nbsp;Hugging&nbsp;Face</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#8288;<a href="https://www.seavik.site/#contact"><img src="./assets/profile/contact.svg" alt="" width="16" height="16" align="middle">&nbsp;Get&nbsp;in&nbsp;touch</a>
+  <a href="https://www.seavik.site/"><img src="./assets/profile/portfolio-link.svg" alt="Portfolio"></a><a href="https://www.linkedin.com/in/mao-seavik"><img src="./assets/profile/linkedin-link.svg" alt="LinkedIn"></a>
+  <a href="https://huggingface.co/Maoseavik"><img src="./assets/profile/hugging-face-link.svg" alt="Hugging Face"></a><a href="https://www.seavik.site/#contact"><img src="./assets/profile/contact-link.svg" alt="Get in touch"></a>
 </p>
 
 ### Selected projects

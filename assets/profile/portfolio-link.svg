@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="30" viewBox="0 0 128 30">
+<title>Portfolio</title>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-weight: 500; font-size: 14px; fill:#1769c4 }
+@media (prefers-color-scheme: dark) { text { fill:#62a8fd } }
+</style>
+<g transform="translate(0 7.0) scale(0.6666666666666666)"><g fill="none" stroke="#8291a6" stroke-width="1.9"><circle cx="12" cy="12" r="10.1"/><path d="M2.2 12h19.6M12 1.9c-5.55 5.4-5.55 14.8 0 20.2M12 1.9c5.55 5.4 5.55 14.8 0 20.2"/></g></g>
+<text x="22" y="20">Portfolio</text>
+</svg>
