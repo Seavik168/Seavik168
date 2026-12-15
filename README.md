@@ -1,4 +1,9 @@
-[![Mao Seavik • Software Engineer in Phnom Penh, Cambodia](./phnom-penh.svg)](https://www.seavik.site/)
+<a href="https://www.seavik.site/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/seavik-mobile.svg">
+    <img src="./assets/seavik.svg" width="100%" alt="Mao Seavik, Software Engineer in Phnom Penh, Cambodia. Clawd taps a star into the sunset.">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://www.seavik.site/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
@@ -7,7 +12,9 @@
   <a href="https://www.seavik.site/#contact">Get in touch</a>
 </p>
 
-**សួស្តី! I’m Seavik.** I build web apps and AI tools for Cambodian merchants and farmers. I also write native Mac apps in Swift and study software development at Norton University.
+### សួស្តី! I’m Seavik.
+
+I build web apps and AI tools for merchants and farmers in Cambodia. I also develop native macOS apps in **Swift** and study software development at **Norton University**.
 
 ## Selected projects
 
