@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="122" viewBox="0 0 640 122" role="img" aria-label="A ladybird scans a duplicate KHQR receipt and flags it for review." stroke-linejoin="round" stroke-linecap="round">
+<title>A ladybird scans a duplicate KHQR receipt and flags it for review.</title>
+<style>@media (prefers-reduced-motion:no-preference){
+ .sweep,.walk{animation:read 12s cubic-bezier(.4,0,.6,1) infinite}
+ .step{animation:toe .38s ease-in-out infinite alternate}.back{animation:toe .38s ease-in-out infinite alternate-reverse}
+ .sensor{animation:wave .82s ease-in-out alternate infinite}.bob{animation:breath .38s ease-in-out infinite alternate}
+ @keyframes toe{0%{transform:rotate(24deg)}50%{transform:translateY(-4px)}100%{transform:rotate(-21deg)}}
+ @keyframes breath{to{transform:translateY(1.6px) rotate(-3deg)}}
+ @keyframes wave{to{transform:rotate(19deg)}}
+ @keyframes read{0%,13%{transform:translateX(0)}69%,91%{transform:translateX(496px)}100%{transform:translateX(0)}}}</style>
+<defs><clipPath id="after"><rect x="-568" width="640" height="122" class="sweep"/></clipPath>
+ <clipPath id="before"><rect x="72" y="0" width="640" height="122" class="sweep"/></clipPath>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#0d202c"/><stop offset="1" stop-color="#163944"/></linearGradient>
+ <radialGradient id="wing" cx=".28" cy=".22" r=".82"><stop stop-color="#ffae75"/><stop offset=".42" stop-color="#f36842"/><stop offset="1" stop-color="#a82328"/></radialGradient>
+ <radialGradient id="head" cx=".7" cy=".2" r=".86"><stop stop-color="#587080"/><stop offset=".7" stop-color="#203348"/><stop offset="1" stop-color="#122032"/></radialGradient>
+ <radialGradient id="shadow"><stop stop-color="#060e18" stop-opacity=".92"/><stop offset="1" stop-color="#060e18" stop-opacity="0"/></radialGradient></defs>
+<rect x="0" y="0" width="640" height="122" rx="14" fill="url(#floor)" /><path d="M-4 85L-211 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M32 85L-152 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M68 85L-93 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M104 85L-34 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M140 85L25 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M176 85L84 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M212 85L143 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M248 85L202 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M284 85L261 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M320 85L320 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M356 85L379 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M392 85L438 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M428 85L497 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M464 85L556 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M500 85L615 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M536 85L674 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M572 85L733 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M608 85L792 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M644 85L851 120" fill="none" stroke="#2a4b54" stroke-width="1" /><path d="M4 84H636M4 94H636M5 109H635" fill="none" stroke="#2b4b53" stroke-width="1" /><circle cx="17" cy="15" r="2.5" fill="#537178" /><circle cx="17" cy="107" r="2.5" fill="#537178" /><circle cx="623" cy="15" r="2.5" fill="#537178" /><circle cx="623" cy="107" r="2.5" fill="#537178" /><text x="34" y="25" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1" fill="#a3bcbc" >CHHLATAI   /   KHQR</text>
+<text x="605" y="25" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" text-anchor="end" letter-spacing="1" fill="#a3bcbc" >01  ·  SLIP CHECK</text>
+<g clip-path="url(#before)"><text x="320" y="69" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#ffdc81" >&gt; one slip, two orders</text>
+</g><g clip-path="url(#after)"><text x="320" y="69" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#7de3bc" >✓ flagged for review</text>
+</g><rect x="1" y="1" width="638" height="120" rx="14" fill="none" stroke="#284b53" stroke-width="2"/><g transform="translate(72 59) scale(1)" class=""><g transform="" class="walk"><ellipse rx="58" ry="8" cy="31" fill="url(#shadow)"/><g transform="translate(-23 14) scale(1)" class=""><g transform="" class="step"><path d="M0 0l-7 5 -6 11h6" fill="none" stroke="#071929" stroke-width="6" /><path d="M0 0l-7 5 -6 11h6" fill="none" stroke="#ffbb63" stroke-width="3" /></g>
+</g>
+<g transform="translate(-31 10) scale(1)" class=""><g transform="" class="back"><path d="M0 0l7 5 6 11h6" fill="none" stroke="#071929" stroke-width="6" /><path d="M0 0l7 5 6 11h6" fill="none" stroke="#ca743e" stroke-width="3" /></g>
+</g>
+<g transform="translate(-5 14) scale(1)" class=""><g transform="" class="back"><path d="M0 0l0 5 0 11h6" fill="none" stroke="#071929" stroke-width="6" /><path d="M0 0l0 5 0 11h6" fill="none" stroke="#ffbb63" stroke-width="3" /></g>
+</g>
+<g transform="translate(-13 10) scale(1)" class=""><g transform="" class="step"><path d="M0 0l0 5 0 11h6" fill="none" stroke="#071929" stroke-width="6" /><path d="M0 0l0 5 0 11h6" fill="none" stroke="#ca743e" stroke-width="3" /></g>
+</g>
+<g transform="translate(14 14) scale(1)" class=""><g transform="" class="step"><path d="M0 0l7 5 6 11h6" fill="none" stroke="#071929" stroke-width="6" /><path d="M0 0l7 5 6 11h6" fill="none" stroke="#ffbb63" stroke-width="3" /></g>
+</g>
+<g transform="translate(6 10) scale(1)" class=""><g transform="" class="back"><path d="M0 0l-7 5 -6 11h6" fill="none" stroke="#071929" stroke-width="6" /><path d="M0 0l-7 5 -6 11h6" fill="none" stroke="#ca743e" stroke-width="3" /></g>
+</g>
+<g transform="" class="bob"><path d="M-41 7Q-42-22-14-23Q9-25 14 4Q10 21-17 18Q-38 18-41 7" fill="#192535" stroke="#081930" stroke-width="1.6" /><path d="M-43 4Q-41-22-17-24Q9-26 13 0C10 10-39 18-43 4Z" fill="url(#wing)" stroke="#531b28" stroke-width="1.7" /><path d="M-39-3Q-31-20-15-20" fill="none" stroke="#ffcc9b" stroke-width="2.7" /><circle cx="-29" cy="3" r="4.2" fill="#382538" /><circle cx="-14" cy="-9" r="5.5" fill="#382538" /><circle cx="0" cy="0" r="3.9" fill="#382538" /><circle cx="-32" cy="-10" r="2.4" fill="#382538" /><circle cx="22" cy="0" r="17" fill="url(#head)" stroke="#0b1621" stroke-width="1.4"/><g transform="translate(20 -11) scale(1)" class=""><g transform="" class="sensor"><path d="M0 0Q0-13 9-16" fill="none" stroke="#efd093" stroke-width="2" /><circle cx="9" cy="-16" r="2.7" fill="#ffdc81" /></g>
+</g>
+<g transform="translate(29 -8) scale(1)" class=""><g transform="" class="sensor"><path d="M0 0Q0-13 9-16" fill="none" stroke="#efd093" stroke-width="2" /><circle cx="9" cy="-16" r="2.7" fill="#ffdc81" /></g>
+</g>
+<g transform="translate(33 -3) scale(1)" class=""><ellipse rx="6.6" ry="8.4" fill="#fff6d6"/><circle cx="2" cy="0" r="3.4" fill="#182c38" /><circle cx="3" cy="-1" r="1.3" fill="white" /></g>
+<g transform="translate(21 -4) scale(1)" class=""><ellipse rx="6.6" ry="8.4" fill="#fff6d6"/><circle cx="2" cy="0" r="3.4" fill="#182c38" /><circle cx="3" cy="-1" r="1.3" fill="white" /></g>
+<path d="M23 8q5 4 10 0" fill="none" stroke="#ffbd48" stroke-width="2" /></g>
+</g>
+</g>
+<text x="608" y="110" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" text-anchor="end" letter-spacing="1" fill="#90aeb0" >SLIP.LOG</text>
+
+</svg>

@@ -1,0 +1,22 @@
+# Mao Seavik
+
+> Software engineer in Phnom Penh, Cambodia, studying computer science at Norton University.
+
+## Profile
+
+- [Portfolio](https://www.seavik.site/)
+- [Résumé](https://www.seavik.site/resume/Mao%20Seavik_Resume.pdf)
+- [Experience and projects](https://github.com/Seavik168/Seavik168/blob/main/profile.json)
+- [Khmer profile](https://github.com/Seavik168/Seavik168/blob/main/README.km.md)
+- [Models](https://huggingface.co/Maoseavik)
+
+## Projects
+
+- [ChhlatAI](https://github.com/Seavik168/ChhlatAI) — A shared inbox for Cambodian shops with KHQR invoices and payment receipt verification.
+- [AgriSystem](https://github.com/CHHORNGL/Project_Assignment) — Khmer and English crop health app built by a four-person team. Farmers can review evidence for each possible diagnosis.
+- [KramaIsland](https://github.com/Seavik168/KramaIsland) — Native macOS controls for media, timers and clipboard history, with one AppKit panel per display.
+
+## Contact
+
+- [Contact form](https://www.seavik.site/#contact)
+- [LinkedIn](https://www.linkedin.com/in/mao-seavik)

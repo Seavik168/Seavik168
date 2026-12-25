@@ -1,0 +1,86 @@
+{
+  "basics": {
+    "name": "Mao Seavik",
+    "label": "Software Engineer",
+    "location": {
+      "city": "Phnom Penh",
+      "countryCode": "KH"
+    },
+    "url": "https://www.seavik.site/",
+    "profiles": [
+      {
+        "network": "GitHub",
+        "url": "https://github.com/Seavik168"
+      },
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mao-seavik"
+      },
+      {
+        "network": "Hugging Face",
+        "url": "https://huggingface.co/Maoseavik"
+      }
+    ]
+  },
+  "resume": "https://www.seavik.site/resume/Mao%20Seavik_Resume.pdf",
+  "contact": "https://www.seavik.site/#contact",
+  "education": [
+    {
+      "institution": "Norton University",
+      "area": "Computer Science",
+      "studyType": "Bachelor’s degree in progress"
+    },
+    {
+      "institution": "SalaIT",
+      "area": "Full-Stack Software Development",
+      "endDate": "2026-04"
+    }
+  ],
+  "work": [
+    {
+      "name": "KRU IT Solution & ETEC Center",
+      "position": "Backend Development Intern",
+      "startDate": "2026-07",
+      "endDate": "2026-10",
+      "summary": "Designed MySQL tables and wrote Laravel APIs for a travel platform."
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChhlatAI",
+      "url": "https://github.com/Seavik168/ChhlatAI",
+      "description": "A shared inbox for Cambodian shops with KHQR invoices and payment receipt verification.",
+      "keywords": [
+        "TypeScript",
+        "React",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "implementation": "https://github.com/Seavik168/ChhlatAI/blob/1b92fd07817c4461bd2cb2db4c2d2eaac2599ad8/backend/app/services/payments.py#L511-L527"
+    },
+    {
+      "name": "AgriSystem",
+      "url": "https://github.com/CHHORNGL/Project_Assignment",
+      "description": "Khmer and English crop health app built by a four-person team. Farmers can review evidence for each possible diagnosis.",
+      "keywords": [
+        "Python",
+        "Flask",
+        "PyTorch",
+        "Flutter"
+      ],
+      "implementation": "https://github.com/CHHORNGL/Project_Assignment/blob/8514f5abb90a731728cbd4831096ea691d557096/backend/app/services/rule_engine.py#L434-L495"
+    },
+    {
+      "name": "KramaIsland",
+      "url": "https://github.com/Seavik168/KramaIsland",
+      "description": "Native macOS controls for media, timers and clipboard history, with one AppKit panel per display.",
+      "keywords": [
+        "Swift",
+        "SwiftUI",
+        "AppKit",
+        "Core Audio"
+      ],
+      "implementation": "https://github.com/Seavik168/KramaIsland/blob/93f1554bc173d0154c429c49849e2a2e0503fd56/architecture/runtime.md#why-the-window-and-the-island-have-different-sizes"
+    }
+  ]
+}
