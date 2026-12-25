@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <samp><a href="https://www.seavik.site/">ស្នាដៃ</a> · <a href="https://www.seavik.site/resume/Mao%20Seavik_Resume.pdf">ប្រវត្តិរូប</a> · <a href="https://www.linkedin.com/in/mao-seavik">LinkedIn</a> · <a href="https://huggingface.co/Maoseavik">Hugging Face</a> · <a href="https://www.seavik.site/#contact">ទាក់ទង</a></samp> · <b><a href="./README.md">English</a></b>
+  <samp><a href="https://www.seavik.site/">ស្នាដៃ</a> · <a href="https://www.seavik.site/resume/Mao%20Seavik_Resume.pdf">ប្រវត្តិរូប</a> · <a href="https://www.linkedin.com/in/mao-seavik">LinkedIn</a> &nbsp; <a href="https://huggingface.co/Maoseavik">Hugging&nbsp;Face</a> · <a href="https://www.seavik.site/#contact">ទាក់ទង</a></samp> · <b><a href="./README.md">English</a></b>
 </p>
 
 **សួស្តី! ខ្ញុំឈ្មោះ Seavik។** ខ្ញុំកំពុងសិក្សាផ្នែកវិទ្យាសាស្ត្រកុំព្យូទ័រនៅសាកលវិទ្យាល័យន័រតុន រាជធានីភ្នំពេញ។ ខ្ញុំប្រើ TypeScript និង Python ដើម្បីបង្កើតកម្មវិធីលើបណ្ដាញ ហើយប្រើ Swift ដើម្បីបង្កើតកម្មវិធីសម្រាប់ Mac។
@@ -27,7 +27,7 @@
   </picture></a>
 </p>
 
-<p align="center"><sub>៥២ សប្ដាហ៍ពេញចុងក្រោយ · ធ្វើបច្ចុប្បន្នភាពរៀងរាល់ថ្ងៃអាទិត្យ</sub></p>
+<p align="center"><sub>៥២ សប្ដាហ៍ · ធ្វើបច្ចុប្បន្នភាពរាល់ថ្ងៃអាទិត្យ</sub></p>
 
 ### ការសិក្សា និងបទពិសោធន៍
 

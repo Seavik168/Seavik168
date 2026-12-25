@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <samp><a href="https://www.seavik.site/">Portfolio</a> · <a href="https://www.seavik.site/resume/Mao%20Seavik_Resume.pdf">Résumé</a> · <a href="https://www.linkedin.com/in/mao-seavik">LinkedIn</a> · <a href="https://huggingface.co/Maoseavik">Hugging Face</a> · <a href="https://www.seavik.site/#contact">Contact</a></samp> · <b><a href="./README.km.md">ភាសាខ្មែរ</a></b>
+  <samp><a href="https://www.seavik.site/">Portfolio</a> · <a href="https://www.seavik.site/resume/Mao%20Seavik_Resume.pdf">Résumé</a> · <a href="https://www.linkedin.com/in/mao-seavik">LinkedIn</a> &nbsp; <a href="https://huggingface.co/Maoseavik">Hugging&nbsp;Face</a> · <a href="https://www.seavik.site/#contact">Contact</a></samp> · <b><a href="./README.km.md">ភាសាខ្មែរ</a></b>
 </p>
 
 **សួស្តី! I’m Seavik.** I study computer science at Norton University in Phnom Penh. I build web apps in TypeScript and Python and write native Mac apps in Swift.
@@ -27,7 +27,7 @@ In Cambodia, customers often send shops payment screenshots by chat. But what if
   </picture></a>
 </p>
 
-<p align="center"><sub>52 complete weeks · Updated every Sunday · <a href="#github-activity">Activity breakdown ↓</a></sub></p>
+<p align="center"><sub>52 weeks · Updated Sundays · <a href="#github-activity">Chart&nbsp;↓</a></sub></p>
 
 ### Timeline
 
