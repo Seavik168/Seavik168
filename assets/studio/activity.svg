@@ -22,7 +22,7 @@
 <circle cx="83.2" cy="197" r="3.8" fill="#dfdeca"/>
 <circle cx="83.2" cy="217" r="3.8" fill="#dfdeca"/>
 <text x="101" y="80" fill="#00685f" font-family="ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="600" text-anchor="start">Jan</text>
-<circle cx="101.4" cy="97" r="3.8" fill="#dfdeca"/>
+<circle cx="101.4" cy="97" r="4.8" fill="#91cbb5"/>
 <circle cx="101.4" cy="117" r="4.8" fill="#91cbb5"/>
 <circle cx="101.4" cy="137" r="3.8" fill="#dfdeca"/>
 <circle cx="101.4" cy="157" r="3.8" fill="#dfdeca"/>
@@ -228,8 +228,8 @@
 <circle cx="611.0" cy="117" r="6.9" fill="#126b65"/>
 <circle cx="611.0" cy="137" r="6.9" fill="#126b65"/>
 <circle cx="611.0" cy="157" r="6.9" fill="#126b65"/>
-<circle cx="611.0" cy="177" r="3.8" fill="#dfdeca"/>
-<circle cx="611.0" cy="197" r="4.8" fill="#91cbb5"/>
+<circle cx="611.0" cy="177" r="4.8" fill="#91cbb5"/>
+<circle cx="611.0" cy="197" r="3.8" fill="#dfdeca"/>
 <circle cx="611.0" cy="217" r="3.8" fill="#dfdeca"/>
 <circle cx="629.2" cy="97" r="3.8" fill="#dfdeca"/>
 <circle cx="629.2" cy="117" r="3.8" fill="#dfdeca"/>
