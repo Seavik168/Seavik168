@@ -15,8 +15,8 @@
 
 <p align="center">
   <a href="https://github.com/Seavik168/ChhlatAI/blob/1b92fd07817c4461bd2cb2db4c2d2eaac2599ad8/backend/app/services/payments.py#L511-L527"><picture>
-    <source media="(max-width: 660px), (min-width: 768px) and (max-width: 1020px)" srcset="./assets/studio/receipt-mobile.svg">
-    <img src="./assets/studio/receipt.svg" alt="សត្វល្អិតតូចមួយរកឃើញបង្កាន់ដៃស្ទួន ហើយសម្គាល់វាឱ្យបុគ្គលិកពិនិត្យ។" width="100%">
+    <source media="(max-width: 660px), (min-width: 768px) and (max-width: 1020px)" srcset="./assets/studio/receipt-km-mobile.svg">
+    <img src="./assets/studio/receipt-km.svg" alt="ChhlatAI រកឃើញលេខយោង KHQR ស្ទួន ហើយបញ្ជូនការបញ្ជាទិញទីពីរឱ្យបុគ្គលិកពិនិត្យ។" width="100%">
   </picture></a>
 </p>
 
@@ -117,5 +117,3 @@
 [![ទិដ្ឋភាពក្រុងភ្នំពេញពេលថ្ងៃលិច](./phnom-penh.svg)](https://www.seavik.site/)
 
 </details>
-
-<sub>[profile.json](./profile.json) · [llms.txt](./llms.txt) · គំនិតរចនាពី [@Legend101Zz](https://github.com/Legend101Zz)</sub>

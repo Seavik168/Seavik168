@@ -16,7 +16,7 @@ In Cambodia, customers often send shops payment screenshots by chat. But what if
 <p align="center">
   <a href="https://github.com/Seavik168/ChhlatAI/blob/1b92fd07817c4461bd2cb2db4c2d2eaac2599ad8/backend/app/services/payments.py#L511-L527"><picture>
     <source media="(max-width: 660px), (min-width: 768px) and (max-width: 1020px)" srcset="./assets/studio/receipt-mobile.svg">
-    <img src="./assets/studio/receipt.svg" alt="A ladybird finds one receipt on two orders and flags it for review." width="100%">
+    <img src="./assets/studio/receipt.svg" alt="ChhlatAI checks two orders, spots a reused KHQR reference and flags the second order for review." width="100%">
   </picture></a>
 </p>
 
@@ -117,5 +117,3 @@ Working on Khmer-language software, payment systems or macOS apps? [Send me a no
 [![Phnom Penh at sunset](./phnom-penh.svg)](https://www.seavik.site/)
 
 </details>
-
-<sub>[profile.json](./profile.json) · [llms.txt](./llms.txt) · Design inspired by [@Legend101Zz](https://github.com/Legend101Zz)</sub>
