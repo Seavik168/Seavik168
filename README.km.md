@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://www.seavik.site/"><picture>
-    <source media="(max-width: 660px), (min-width: 768px) and (max-width: 1020px)" srcset="./assets/studio/desk-mobile.svg?v=retro">
-    <img src="./assets/studio/desk.svg?v=retro" alt="Mao Seavik · វិស្វករផ្នែកទន់នៅរាជធានីភ្នំពេញ ប្រទេសកម្ពុជា" width="100%">
+    <source media="(max-width: 660px), (min-width: 768px) and (max-width: 1020px)" srcset="https://raw.githubusercontent.com/Seavik168/Seavik168/571ed1725e367f40da412f7c498b538766b03141/assets/studio/desk-mobile.svg">
+    <img src="https://raw.githubusercontent.com/Seavik168/Seavik168/571ed1725e367f40da412f7c498b538766b03141/assets/studio/desk.svg" alt="Mao Seavik · វិស្វករផ្នែកទន់នៅរាជធានីភ្នំពេញ ប្រទេសកម្ពុជា" width="100%">
   </picture></a>
 </p>
 
